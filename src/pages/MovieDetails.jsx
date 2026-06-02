@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
-import { fetchMovieDetails } from "../services/movieAPI";
+import { fetchMovieDetails } from "../services/movieApi";
 
 const MovieDetails = () => {
   const { id } = useParams();

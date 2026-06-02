@@ -1,8 +1,8 @@
 import React from "react";
 import { useEffect, useState } from "react";
-import { fetchTrendingMovies } from "../services/movieAPI";
+import { fetchTrendingMovies } from "../services/movieApi";
 import MovieCard from "../components/MovieCard";
-import { searchMovies } from "../services/movieAPI";
+import { searchMovies } from "../services/movieApi";
 
 const Home = () => {
   const [movies, setMovies] = useState([]);
